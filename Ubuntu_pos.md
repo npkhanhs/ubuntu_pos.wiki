@@ -10,7 +10,7 @@
 # File GetSN.py
 
 * Up info in file info to web
-# File check_update.py
+# File Check_update.py
 * check ver -> download file update
 # File Update
 * need update
