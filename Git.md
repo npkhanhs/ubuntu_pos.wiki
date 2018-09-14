@@ -1,7 +1,8 @@
 ## Git
 
 
-* git clone : clone git
+* git clone : clone git    ex: git clone https://gitlab.com/pyfml/pyfml   ui3nser: npkhanhs@gmail.com, 
+  gitKh@nhchinhuh
 * git add "filename" : add file muon up 
 * git commit -m "noi dung chinh sua" 
 * git pull
